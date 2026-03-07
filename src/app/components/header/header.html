@@ -1,0 +1,20 @@
+<header style="position: relative;">
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">
+        <h1>Kit Construct</h1>
+      </div>
+      <ul class="nav-menu" [class.active]="menuActive">
+        <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" (click)="closeMenu()">{{ translations.nav?.inicio }}</a></li>
+        <li><a routerLink="/proyectos" routerLinkActive="active" (click)="closeMenu()">{{ translations.nav?.proyectos }}</a></li>
+        <li><a routerLink="/contacto" routerLinkActive="active" (click)="closeMenu()">{{ translations.nav?.contacto }}</a></li>
+      </ul>
+      <app-language-selector></app-language-selector>
+      <div class="hamburger" (click)="toggleMenu()" [class.active]="menuActive">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+</header>

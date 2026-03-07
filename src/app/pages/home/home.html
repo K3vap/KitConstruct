@@ -1,0 +1,56 @@
+<!-- Hero Section -->
+<section class="hero">
+  <app-particle-background [isHeader]="false"></app-particle-background>
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <h2>{{ translations.hero?.title }}</h2>
+      <p>{{ translations.hero?.subtitle }}</p>
+      <a routerLink="/contacto" class="btn btn-primary">{{ translations.hero?.cta }}</a>
+    </div>
+  </div>
+</section>
+
+<!-- Servicios -->
+<section class="servicios">
+  <div class="container">
+    <h2 class="section-title">{{ translations.servicios?.title }}</h2>
+    <div class="servicios-grid">
+      <div class="servicio-card">
+        <div class="servicio-icon">🏗️</div>
+        <h3>{{ translations.servicios?.servicio1?.title }}</h3>
+        <p>{{ translations.servicios?.servicio1?.desc }}</p>
+      </div>
+      <div class="servicio-card">
+        <div class="servicio-icon">🔨</div>
+        <h3>{{ translations.servicios?.servicio2?.title }}</h3>
+        <p>{{ translations.servicios?.servicio2?.desc }}</p>
+      </div>
+      <div class="servicio-card">
+        <div class="servicio-icon">🏠</div>
+        <h3>{{ translations.servicios?.servicio3?.title }}</h3>
+        <p>{{ translations.servicios?.servicio3?.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Proyectos Destacados -->
+<section class="proyectos-preview">
+  <div class="container">
+    <h2 class="section-title">{{ translations.proyectos?.title }}</h2>
+    <div class="proyectos-grid">
+      <div class="proyecto-card">
+        <div class="proyecto-img">
+          <img src="assets/img/proyectos/Proyecto1.jpeg" alt="Proyecto 1">
+        </div>
+        <div class="proyecto-info">
+          <h3>{{ translations.proyectos?.proyecto1?.title }}</h3>
+          <p>{{ translations.proyectos?.proyecto1?.location }}</p>
+        </div>
+      </div>
+    </div>
+    <div class="ver-mas">
+      <a routerLink="/proyectos" class="btn btn-secondary">{{ translations.proyectos?.verTodos }}</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,76 @@
+<!-- Página Header -->
+<section class="page-header">
+  <app-particle-background [isHeader]="true"></app-particle-background>
+  <div class="container" style="position: relative; z-index: 2;">
+    <h1>{{ translations.pageSobre?.title }}</h1>
+    <p>{{ translations.pageSobre?.subtitle }}</p>
+  </div>
+</section>
+
+<!-- Contenido Sobre Nosotros -->
+<section class="sobre-nosotros-content">
+  <div class="container">
+    <div class="sobre-container">
+      <div class="sobre-texto">
+        <h2>{{ translations.pageSobre?.historia?.title }}</h2>
+        <p>{{ translations.pageSobre?.historia?.p1 }}</p>
+        <p>{{ translations.pageSobre?.historia?.p2 }}</p>
+        <p>{{ translations.pageSobre?.historia?.p3 }}</p>
+      </div>
+      <div class="sobre-img">
+        <img src="assets/img/sobre-nosotros.jpg" alt="Sobre Nosotros">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Valores -->
+<section class="valores">
+  <div class="container">
+    <h2 class="section-title">{{ translations.pageSobre?.valores?.title }}</h2>
+    <div class="valores-grid">
+      <div class="valor-item">
+        <h3>{{ translations.pageSobre?.valores?.valor1?.title }}</h3>
+        <p>{{ translations.pageSobre?.valores?.valor1?.desc }}</p>
+      </div>
+      <div class="valor-item">
+        <h3>{{ translations.pageSobre?.valores?.valor2?.title }}</h3>
+        <p>{{ translations.pageSobre?.valores?.valor2?.desc }}</p>
+      </div>
+      <div class="valor-item">
+        <h3>{{ translations.pageSobre?.valores?.valor3?.title }}</h3>
+        <p>{{ translations.pageSobre?.valores?.valor3?.desc }}</p>
+      </div>
+      <div class="valor-item">
+        <h3>{{ translations.pageSobre?.valores?.valor4?.title }}</h3>
+        <p>{{ translations.pageSobre?.valores?.valor4?.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experiencia -->
+<section class="sobre-nosotros-content">
+  <div class="container">
+    <div class="sobre-container" style="flex-direction: row-reverse;">
+      <div class="sobre-texto">
+        <h2>{{ translations.pageSobre?.experiencia?.title }}</h2>
+        <p>{{ translations.pageSobre?.experiencia?.p1 }}</p>
+        <p>{{ translations.pageSobre?.experiencia?.p2 }}</p>
+        <p>{{ translations.pageSobre?.experiencia?.p3 }}</p>
+      </div>
+      <div class="sobre-img">
+        <img src="assets/img/equipo.jpg" alt="Nuestro Equipo">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+  <div class="container">
+    <h2>{{ translations.cta?.sobreTitle }}</h2>
+    <p>{{ translations.cta?.sobreSubtitle }}</p>
+    <a routerLink="/contacto" class="btn btn-primary">{{ translations.cta?.sobreButton }}</a>
+  </div>
+</section>

@@ -1,0 +1,104 @@
+<!-- Página Header -->
+<section class="page-header">
+  <app-particle-background [isHeader]="true"></app-particle-background>
+  <div class="container" style="position: relative; z-index: 2;">
+    <h1>{{ translations.pageContacto?.title }}</h1>
+    <p>{{ translations.pageContacto?.subtitle }}</p>
+  </div>
+</section>
+
+<!-- Sección de Contacto -->
+<section class="contacto-section">
+  <div class="container">
+    <div class="contacto-container">
+      <!-- Formulario -->
+      <div class="contacto-form">
+        <h2>{{ translations.pageContacto?.form?.title }}</h2>
+        <form action="https://formspree.io/f/xpqjwaje" method="POST">
+          <div class="form-group">
+            <label for="nombre">{{ translations.pageContacto?.form?.nombre }}</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              [(ngModel)]="formData.nombre"
+              required>
+          </div>
+          <div class="form-group">
+            <label for="email">{{ translations.pageContacto?.form?.email }}</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              [(ngModel)]="formData.email"
+              required>
+          </div>
+          <div class="form-group">
+            <label for="telefono">{{ translations.pageContacto?.form?.telefono }}</label>
+            <input
+              type="tel"
+              id="telefono"
+              name="telefono"
+              [(ngModel)]="formData.telefono"
+              required>
+          </div>
+          <div class="form-group">
+            <label for="servicio">{{ translations.pageContacto?.form?.servicio }}</label>
+            <select
+              id="servicio"
+              name="servicio"
+              [(ngModel)]="formData.servicio"
+              style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-family: inherit;">
+              <option value="">{{ translations.pageContacto?.form?.seleccionar }}</option>
+              <option value="obra-nueva">{{ translations.pageContacto?.form?.obraNueva }}</option>
+              <option value="reforma">{{ translations.pageContacto?.form?.reforma }}</option>
+              <option value="rehabilitacion">{{ translations.pageContacto?.form?.rehabilitacion }}</option>
+              <option value="otro">{{ translations.pageContacto?.form?.otro }}</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mensaje">{{ translations.pageContacto?.form?.mensaje }}</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              [(ngModel)]="formData.mensaje"
+              required></textarea>
+          </div>
+          <button
+            type="submit"
+            class="btn btn-primary"
+            style="width: 100%; cursor: pointer; border: none;">
+            {{ translations.pageContacto?.form?.enviar }}
+          </button>
+        </form>
+      </div>
+
+      <!-- Información de Contacto -->
+      <div class="contacto-info">
+        <h2>{{ translations.pageContacto?.info?.title }}</h2>
+
+        <div class="info-item">
+          <h3>{{ translations.pageContacto?.info?.direccion }}</h3>
+          <p>17411 Vidreres<br>España</p>
+        </div>
+
+        <div class="info-item">
+          <h3>{{ translations.pageContacto?.info?.telefono }}</h3>
+          <p>+34 658 66 90 31<br>{{ translations.footer?.scheduleHours }}</p>
+        </div>
+
+        <div class="info-item">
+          <h3>{{ translations.pageContacto?.info?.email }}</h3>
+          <p>kitconstruct.sl&#64;gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Mapa (placeholder) -->
+<section class="mapa-section" style="padding: 0;">
+  <div style="width: 100%; height: 400px; background-color: #ddd; display: flex; align-items: center; justify-content: center; color: #666;">
+    <p>{{ translations.pageContacto?.mapa }}</p>
+  </div>
+</section>

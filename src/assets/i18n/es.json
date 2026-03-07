@@ -1,0 +1,141 @@
+{
+  "nav": {
+    "inicio": "Inicio",
+    "proyectos": "Proyectos",
+    "sobre": "Sobre Nosotros",
+    "contacto": "Contacto"
+  },
+  "hero": {
+    "title": "Construyendo tus sueños",
+    "subtitle": "Más de 20 años de experiencia en construcción y reformas",
+    "cta": "Solicita Presupuesto"
+  },
+  "servicios": {
+    "title": "Nuestros Servicios",
+    "servicio1": {
+      "title": "Obra Nueva",
+      "desc": "Construcción de viviendas desde cero con los mejores materiales"
+    },
+    "servicio2": {
+      "title": "Reformas",
+      "desc": "Reformas integrales y parciales adaptadas a tus necesidades"
+    },
+    "servicio3": {
+      "title": "Rehabilitación",
+      "desc": "Restauración y rehabilitación de edificios antiguos"
+    }
+  },
+  "proyectos": {
+    "title": "Proyectos Destacados",
+    "verTodos": "Ver Todos los Proyectos",
+    "proyecto1": {
+      "title": "Chalet Moderno",
+      "location": "📍 La Goba, 2026",
+      "desc": "Construcción de chalet unifamiliar de 250m² con diseño contemporáneo y acabados de lujo."
+    },
+    "proyecto2": {
+      "title": "Reforma Integral",
+      "location": "📍 Barcelona, 2023",
+      "desc": "Reforma completa de vivienda de 120m² en el centro de Barcelona."
+    },
+    "proyecto3": {
+      "title": "Casa Unifamiliar",
+      "location": "📍 Valencia, 2022",
+      "desc": "Construcción de vivienda unifamiliar de 180m² con jardín y piscina."
+    },
+    "proyecto4": {
+      "title": "Edificio Residencial",
+      "location": "📍 Sevilla, 2022",
+      "desc": "Construcción de edificio de 6 viviendas con garaje subterráneo."
+    },
+    "proyecto5": {
+      "title": "Rehabilitación Fachada",
+      "location": "📍 Bilbao, 2021",
+      "desc": "Rehabilitación completa de fachada de edificio histórico."
+    },
+    "proyecto6": {
+      "title": "Nave Industrial",
+      "location": "📍 Zaragoza, 2021",
+      "desc": "Construcción de nave industrial de 500m² para almacenamiento."
+    }
+  },
+  "pageProyectos": {
+    "title": "Nuestros Proyectos",
+    "subtitle": "Descubre las obras que hemos realizado con dedicación y profesionalidad"
+  },
+  "pageSobre": {
+    "title": "Sobre Nosotros",
+    "subtitle": "Conoce nuestra historia y filosofía de trabajo",
+    "historia": {
+      "title": "Nuestra Historia",
+      "p1": "Con más de 20 años de experiencia en el sector de la construcción, nos hemos consolidado como una empresa de referencia en la zona. Comenzamos como un pequeño equipo de profesionales apasionados por la construcción y hoy somos un equipo completo capaz de llevar a cabo cualquier proyecto.",
+      "p2": "Nuestro compromiso siempre ha sido ofrecer construcciones de máxima calidad, cumpliendo con los plazos establecidos y manteniendo los más altos estándares de seguridad y profesionalidad.",
+      "p3": "Cada proyecto que realizamos lleva nuestra firma de calidad, dedicación y atención al detalle."
+    },
+    "valores": {
+      "title": "Nuestros Valores",
+      "valor1": {
+        "title": "🎯 Compromiso",
+        "desc": "Cumplimos nuestros plazos y presupuestos, manteniendo siempre la máxima calidad en cada proyecto."
+      },
+      "valor2": {
+        "title": "✨ Calidad",
+        "desc": "Utilizamos los mejores materiales y técnicas de construcción más avanzadas del mercado."
+      },
+      "valor3": {
+        "title": "🤝 Confianza",
+        "desc": "Construimos relaciones duraderas con nuestros clientes basadas en la transparencia y honestidad."
+      },
+      "valor4": {
+        "title": "🛡️ Seguridad",
+        "desc": "La seguridad de nuestros trabajadores y clientes es siempre nuestra máxima prioridad."
+      }
+    },
+    "experiencia": {
+      "title": "Experiencia y Profesionalidad",
+      "p1": "Nuestro equipo está formado por profesionales altamente cualificados en todas las áreas de la construcción: arquitectos, aparejadores, ingenieros y operarios especializados.",
+      "p2": "Disponemos de todos los permisos y certificaciones necesarias para llevar a cabo cualquier tipo de obra, desde pequeñas reformas hasta grandes proyectos de construcción.",
+      "p3": "Cada miembro de nuestro equipo comparte la misma pasión por la excelencia y el trabajo bien hecho."
+    }
+  },
+  "pageContacto": {
+    "title": "Contacto",
+    "subtitle": "Estamos aquí para ayudarte con tu proyecto",
+    "form": {
+      "title": "Solicita Presupuesto",
+      "nombre": "Nombre completo *",
+      "email": "Email *",
+      "telefono": "Teléfono *",
+      "servicio": "Tipo de servicio",
+      "seleccionar": "Selecciona un servicio",
+      "obraNueva": "Obra Nueva",
+      "reforma": "Reforma",
+      "rehabilitacion": "Rehabilitación",
+      "otro": "Otro",
+      "mensaje": "Cuéntanos sobre tu proyecto *",
+      "enviar": "Enviar Mensaje"
+    },
+    "info": {
+      "title": "Información de Contacto",
+      "direccion": "📍 Dirección",
+      "telefono": "📞 Teléfono",
+      "email": "📧 Email"
+    },
+    "mapa": "Aquí iría un mapa de Google Maps con tu ubicación"
+  },
+  "cta": {
+    "title": "¿Tienes un proyecto en mente?",
+    "subtitle": "Contacta con nosotros y te ayudaremos a hacerlo realidad",
+    "button": "Solicitar Presupuesto",
+    "sobreTitle": "¿Quieres trabajar con nosotros?",
+    "sobreSubtitle": "Estaremos encantados de ayudarte con tu próximo proyecto",
+    "sobreButton": "Contactar"
+  },
+  "footer": {
+    "desc": "Construcción de calidad con más de 20 años de experiencia",
+    "contact": "Contacto",
+    "schedule": "Horario",
+    "scheduleHours": "Lunes a Domingo: 9:00 - 18:00",
+    "rights": "Todos los derechos reservados"
+  }
+}

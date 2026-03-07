@@ -1,0 +1,35 @@
+<!-- Página Header -->
+<section class="page-header">
+  <app-particle-background [isHeader]="true"></app-particle-background>
+  <div class="container" style="position: relative; z-index: 2;">
+    <h1>{{ translations.pageProyectos?.title }}</h1>
+    <p>{{ translations.pageProyectos?.subtitle }}</p>
+  </div>
+</section>
+
+<!-- Proyectos -->
+<section class="proyectos-completos">
+  <div class="container">
+    <div class="proyectos-grid">
+      <div class="proyecto-card">
+        <div class="proyecto-img">
+          <img src="assets/img/proyectos/Proyecto1.jpeg" alt="Chalet Moderno">
+        </div>
+        <div class="proyecto-info">
+          <h3>{{ translations.proyectos?.proyecto1?.title }}</h3>
+          <p class="proyecto-ubicacion">{{ translations.proyectos?.proyecto1?.location }}</p>
+          <p>{{ translations.proyectos?.proyecto1?.desc }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+  <div class="container">
+    <h2>{{ translations.cta?.title }}</h2>
+    <p>{{ translations.cta?.subtitle }}</p>
+    <a routerLink="/contacto" class="btn btn-primary">{{ translations.cta?.button }}</a>
+  </div>
+</section>

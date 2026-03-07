@@ -1,0 +1,19 @@
+header {
+  position: relative;
+  overflow: hidden;
+}
+
+app-particle-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.navbar {
+  position: relative;
+  z-index: 1; /* Por encima de las partículas */
+}

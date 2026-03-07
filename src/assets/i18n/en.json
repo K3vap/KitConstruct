@@ -1,0 +1,141 @@
+{
+  "nav": {
+    "inicio": "Home",
+    "proyectos": "Projects",
+    "sobre": "About Us",
+    "contacto": "Contact"
+  },
+  "hero": {
+    "title": "Building Your Dreams",
+    "subtitle": "Over 20 years of experience in construction and renovation",
+    "cta": "Request Quote"
+  },
+  "servicios": {
+    "title": "Our Services",
+    "servicio1": {
+      "title": "New Construction",
+      "desc": "Building homes from scratch with the best materials"
+    },
+    "servicio2": {
+      "title": "Renovations",
+      "desc": "Complete and partial renovations adapted to your needs"
+    },
+    "servicio3": {
+      "title": "Rehabilitation",
+      "desc": "Restoration and rehabilitation of old buildings"
+    }
+  },
+  "proyectos": {
+    "title": "Featured Projects",
+    "verTodos": "View All Projects",
+    "proyecto1": {
+      "title": "Modern Villa",
+      "location": "📍 La Goba, 2026",
+      "desc": "Construction of a 250m² single-family villa with contemporary design and luxury finishes."
+    },
+    "proyecto2": {
+      "title": "Complete Renovation",
+      "location": "📍 Barcelona, 2023",
+      "desc": "Complete renovation of a 120m² apartment in the center of Barcelona."
+    },
+    "proyecto3": {
+      "title": "Single Family Home",
+      "location": "📍 Valencia, 2022",
+      "desc": "Construction of a 180m² single-family home with garden and pool."
+    },
+    "proyecto4": {
+      "title": "Residential Building",
+      "location": "📍 Seville, 2022",
+      "desc": "Construction of a 6-unit building with underground garage."
+    },
+    "proyecto5": {
+      "title": "Facade Rehabilitation",
+      "location": "📍 Bilbao, 2021",
+      "desc": "Complete rehabilitation of a historic building facade."
+    },
+    "proyecto6": {
+      "title": "Industrial Warehouse",
+      "location": "📍 Zaragoza, 2021",
+      "desc": "Construction of a 500m² industrial warehouse for storage."
+    }
+  },
+  "pageProyectos": {
+    "title": "Our Projects",
+    "subtitle": "Discover the works we have completed with dedication and professionalism"
+  },
+  "pageSobre": {
+    "title": "About Us",
+    "subtitle": "Learn about our history and work philosophy",
+    "historia": {
+      "title": "Our History",
+      "p1": "With over 20 years of experience in the construction sector, we have established ourselves as a reference company in the area. We started as a small team of professionals passionate about construction and today we are a complete team capable of carrying out any project.",
+      "p2": "Our commitment has always been to offer constructions of the highest quality, meeting established deadlines and maintaining the highest standards of safety and professionalism.",
+      "p3": "Every project we undertake carries our signature of quality, dedication and attention to detail."
+    },
+    "valores": {
+      "title": "Our Values",
+      "valor1": {
+        "title": "🎯 Commitment",
+        "desc": "We meet our deadlines and budgets, always maintaining the highest quality in every project."
+      },
+      "valor2": {
+        "title": "✨ Quality",
+        "desc": "We use the best materials and the most advanced construction techniques on the market."
+      },
+      "valor3": {
+        "title": "🤝 Trust",
+        "desc": "We build lasting relationships with our clients based on transparency and honesty."
+      },
+      "valor4": {
+        "title": "🛡️ Safety",
+        "desc": "The safety of our workers and clients is always our top priority."
+      }
+    },
+    "experiencia": {
+      "title": "Experience and Professionalism",
+      "p1": "Our team consists of highly qualified professionals in all areas of construction: architects, surveyors, engineers and specialized workers.",
+      "p2": "We have all the necessary permits and certifications to carry out any type of work, from small renovations to large construction projects.",
+      "p3": "Every member of our team shares the same passion for excellence and work well done."
+    }
+  },
+  "pageContacto": {
+    "title": "Contact",
+    "subtitle": "We are here to help you with your project",
+    "form": {
+      "title": "Request Quote",
+      "nombre": "Full Name *",
+      "email": "Email *",
+      "telefono": "Phone *",
+      "servicio": "Service Type",
+      "seleccionar": "Select a service",
+      "obraNueva": "New Construction",
+      "reforma": "Renovation",
+      "rehabilitacion": "Rehabilitation",
+      "otro": "Other",
+      "mensaje": "Tell us about your project *",
+      "enviar": "Send Message"
+    },
+    "info": {
+      "title": "Contact Information",
+      "direccion": "📍 Address",
+      "telefono": "📞 Phone",
+      "email": "📧 Email"
+    },
+    "mapa": "Google Maps with your location would go here"
+  },
+  "cta": {
+    "title": "Do you have a project in mind?",
+    "subtitle": "Contact us and we will help you make it a reality",
+    "button": "Request Quote",
+    "sobreTitle": "Want to work with us?",
+    "sobreSubtitle": "We will be happy to help you with your next project",
+    "sobreButton": "Contact"
+  },
+  "footer": {
+    "desc": "Quality construction with over 20 years of experience",
+    "contact": "Contact",
+    "schedule": "Schedule",
+    "scheduleHours": "Monday to Sunday: 9:00 AM - 6:00 PM",
+    "rights": "All rights reserved"
+  }
+}
